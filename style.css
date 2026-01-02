@@ -1,0 +1,226 @@
+body{
+    margin: 90;
+    background-image: url("bg.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    color: #ffffff;
+
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+.navbar{
+    position:absolute;
+    top:20px;
+    right:40px;
+    display: flex;
+    gap: 20px;
+    padding: 15px 25px;
+    background: rgba(93, 91, 91, 0.476);
+    backdrop-filter: blur(20px);
+     -webkit-backdrop-filter: blur(10px);
+     margin-top: 40px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.navbar a {
+    text-decoration: solid;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+    color: rgba(2, 2, 2, 0.943);
+}
+
+.logo-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;           /* makes it round */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.logo-btn img {
+    height: 55px;
+    width: auto;
+}
+
+.logo-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+/* PRODUCTS GRID */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 40px;
+    flex-wrap: wrap;
+}
+
+/* GLASS CARD */
+.product-card {
+    width: 260px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+
+    background: rgba(172, 168, 168, 0.436);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    padding: 20px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card img {
+    width: 90%;
+    height:280px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 15px;
+}
+.product-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.518);
+}
+.hero {
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.hero h1 {
+    color: rgba(255, 255, 255, 0.935);
+    margin-bottom: 10px;
+}
+.tagline {
+    color: rgb(255, 255, 255);
+    margin-top: 0;      /* pulls it up */
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    opacity: 0.9;
+}
+/* Wrapper */
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;               /* space between cards */
+    max-width: 420px;
+    margin: 60px auto;
+}
+
+/* Glass card */
+.info-card {
+    padding: 32px 28px;
+    border-radius: 22px;
+
+    background: rgba(109, 8, 8, 0.266);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+
+    color: #ffffff;
+}
+
+.info-card h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    margin-bottom: 6px;
+}
+
+.info-subtitle {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+
+.info-list {
+    margin-top: 22px;
+    padding-left: 20px;
+}
+
+.info-list li {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+.about-card {
+    width: 65%;
+    max-width: 1200px;
+    min-height: 350px;        /* forces landscape feel */
+
+    margin: 80px auto;
+    padding: 50px 70px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    /* rectangle shape */
+    border-radius: 14px;
+
+    /* premium glass / gradient look */
+    background: linear-gradient(
+        135deg,
+        rgba(220, 91, 55, 0.46),
+        rgba(245, 131, 70, 0.487)
+    );
+
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+.about-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.about-card h2 {
+    font-size: 2.6rem;
+    margin-bottom: 28px;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    max-width: 1000px;
+}
